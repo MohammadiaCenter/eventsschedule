@@ -1,10 +1,20 @@
 {
   "schedule": [
     {
+      "type": "Men",
+      "islamic_date": "17th Rabi Ul Awwal",
+      "georgian_date": "August 30, 2026",
+      "time": "",
+      "event": "Jashan e Wildat Prophet Mohammad (PBUH) & Imam Jafar Sadiq (AS).",
+      "maulana": "",
+      "sponsors": "",
+      "address": "7900 Backlick Rd, Springfield, VA 22150"
+    },
+    {
       "type": "Ladies",
       "islamic_date": "10 Rabi Ul Awwal",
-      "georgian_date": "August 23, 2026",
-      "time": "TBD",
+      "georgian_date": "August 29, 2026",
+      "time": "15:00",
       "event": "Ladies - Eid e Zahra (AS)",
       "maulana": "TBD",
       "sponsors": "Naz Sisters",
