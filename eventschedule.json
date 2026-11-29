@@ -2,72 +2,32 @@
   "schedule": [
     {
       "type": "Men",
-      "islamic_date": "17th Rabi Ul Awwal",
-      "georgian_date": "August 30, 2026",
-      "time": "19:00",
-      "event": "Jashan e Wildat Prophet Mohammad (PBUH) & Imam Jafar Sadiq (AS).",
-      "maulana": "Imran Haider Saqi",
-      "sponsors": "Syed Waqar Raza",
-      "address": "7900 Backlick Rd, Springfield, VA 22150"
-    },
-    {
-      "type": "Ladies",
-      "islamic_date": "16 Rabi Ul Awwal",
-      "georgian_date": "August 29, 2026",
-      "time": "1430",
-      "event": "Ladies - Eid e Zahra (AS)",
-      "maulana": "Zakira Tehmina Nawab",
-      "sponsors": "Naz Sisters",
+      "islamic_date": "3 Rajab, 1448",
+      "georgian_date": "12/13/2026",
+      "time": "TBA",
+      "event": "Shahadat Imam Ali Naqi (AS)",
+      "maulana": "TBD",
+      "sponsors": "Bukhari Sadaat",
       "address": "7900 Backlick Rd, Springfield, VA 22150"
     },
     {
       "type": "Men",
-      "islamic_date": "5 Rabi Ul Awwal",
-      "georgian_date": "Tuesday, August 18",
-      "time": "20:30",
-      "event": "Majlis",
-      "maulana": "Syed Arshad Ameer Abidi",
-      "sponsors": "Abbas Naqvi, Shahbaz Haider Naqvi, Nayyar Kazmi",
+      "islamic_date": "",
+      "georgian_date": "12/20/2026",
+      "time": "TBA",
+      "event": "Wiladat of Imam Ali Naqi (AS) & Imam Mohammad Taqi (AS)",
+      "maulana": "TBD",
+      "sponsors": "TBD",
       "address": "7900 Backlick Rd, Springfield, VA 22150"
     },
     {
       "type": "Men",
-      "islamic_date": "6 Rabi Ul Awwal",
-      "georgian_date": "Wednesday, August 19",
-      "time": "20:30",
-      "event": "Majlis",
-      "maulana": "Syed Arshad Ameer Abidi",
-      "sponsors": "Mrs. Nayyer Naqvi",
-      "address": "7900 Backlick Rd, Springfield, VA 22150"
-    },
-    {
-      "type": "Men",
-      "islamic_date": "7 Rabi Ul Awwal",
-      "georgian_date": "Thursday, August 20",
-      "time": "20:30",
-      "event": "Shab e Shahadat Imam Hasan Askari (AS) - Taboot",
-      "maulana": "Syed Arshad Ameer Abidi",
-      "sponsors": "Br. Dr. Miftah Zaidi Family",
-      "address": "7900 Backlick Rd, Springfield, VA 22150"
-    },
-    {
-      "type": "Men",
-      "islamic_date": "8 Rabi Ul Awwal",
-      "georgian_date": "Friday, August 21",
-      "time": "18:00",
-      "event": "Shahadat Imam Hasan Askari (AS) - Alwidai Pursa",
-      "maulana": "Syed Arshad Ameer Abidi",
-      "sponsors": "Open",
-      "address": "7900 Backlick Rd, Springfield, VA 22150"
-    },
-    {
-      "type": "Men",
-      "islamic_date": "9 Rabi Ul Awwal",
-      "georgian_date": "Saturday, August 22",
-      "time": "19:00",
-      "event": "Eid e Zahra (AS)",
-      "maulana": "Syed Arshad Ameer Abidi",
-      "sponsors": "Open",
+      "islamic_date": "13 Rajab, 1448",
+      "georgian_date": "12/22/2026",
+      "time": "TBA",
+      "event": "Jashan e Zahoor Ameer Ul Mo'mineem Imam Ali (AS)",
+      "maulana": "TBD",
+      "sponsors": "TBD",
       "address": "7900 Backlick Rd, Springfield, VA 22150"
     }
   ]
