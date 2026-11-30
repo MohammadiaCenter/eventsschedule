@@ -6,18 +6,18 @@
       "georgian_date": "12/13/2026",
       "time": "TBA",
       "event": "Shahadat Imam Ali Naqi (AS)",
-      "maulana": "TBD",
+      "maulana": "Imran Haider Saqi",
       "sponsors": "Bukhari Sadaat",
       "address": "7900 Backlick Rd, Springfield, VA 22150"
     },
     {
       "type": "Men",
-      "islamic_date": "",
+      "islamic_date": "10 Rajab, 1448",
       "georgian_date": "12/20/2026",
       "time": "TBA",
-      "event": "Wiladat of Imam Ali Naqi (AS) & Imam Mohammad Taqi (AS)",
-      "maulana": "TBD",
-      "sponsors": "TBD",
+      "event": "Jashan e Wiladat of Imam Ali Naqi (AS) & Imam Mohammad Taqi (AS)",
+      "maulana": "TBA",
+      "sponsors": "Open",
       "address": "7900 Backlick Rd, Springfield, VA 22150"
     },
     {
@@ -26,8 +26,8 @@
       "georgian_date": "12/22/2026",
       "time": "TBA",
       "event": "Jashan e Zahoor Ameer Ul Mo'mineem Imam Ali (AS)",
-      "maulana": "TBD",
-      "sponsors": "TBD",
+      "maulana": "Javed Mirza (poet from Pakistan) & Imran Haider Saqi",
+      "sponsors": "Open",
       "address": "7900 Backlick Rd, Springfield, VA 22150"
     },
     {
@@ -36,8 +36,78 @@
       "georgian_date": "12/24/2026",
       "time": "TBA",
       "event": "Shahadat Bibi Zainab (AS)",
-      "maulana": "TBD",
-      "sponsors": "TBD",
+      "maulana": "TBA",
+      "sponsors": "Sayeem Raza Family",
+      "address": "7900 Backlick Rd, Springfield, VA 22150"
+    },
+    {
+      "type": "Men",
+      "islamic_date": "25 Rajab, 1448",
+      "georgian_date": "1/3/2027",
+      "time": "TBA",
+      "event": "Shahadat Imam Musa Kazim (AS)",
+      "maulana": "Ammar Hayder",
+      "sponsors": "Khurram Hussain Family",
+      "address": "7900 Backlick Rd, Springfield, VA 22150"
+    },
+    {
+      "type": "Men",
+      "islamic_date": "28 Rajab, 1448",
+      "georgian_date": "1/6/2027",
+      "time": "TBA",
+      "event": "Safar e Imam Hussain (AS) - Madina to Karbala",
+      "maulana": "Ammar Hayder",
+      "sponsors": "Ali Shah Family",
+      "address": "7900 Backlick Rd, Springfield, VA 22150"
+    },
+    {
+      "type": "Men",
+      "islamic_date": "1 Shab'aan, 1448",
+      "georgian_date": "1/9/2027",
+      "time": "TBA",
+      "event": "Janshan e Wiladat Bibi Zainab (AS) - Ladies ONLY",
+      "maulana": "TBA",
+      "sponsors": "Open",
+      "address": "7900 Backlick Rd, Springfield, VA 22150"
+    },
+    {
+      "type": "Men",
+      "islamic_date": "3 Shab'aan, 1448",
+      "georgian_date": "1/11/2027",
+      "time": "TBA",
+      "event": "Jashan e Wiladat Imam Hussain (AS)",
+      "maulana": "Ishrat Abbas Jaffri",
+      "sponsors": "Open",
+      "address": "7900 Backlick Rd, Springfield, VA 22150"
+    },
+    {
+      "type": "Men",
+      "islamic_date": "4 Shab'aan, 1448",
+      "georgian_date": "1/12/2027",
+      "time": "TBA",
+      "event": "Jashan e Wiladat Maula Abbas (AS)",
+      "maulana": "Ishrat Abbas Jaffri",
+      "sponsors": "Open",
+      "address": "7900 Backlick Rd, Springfield, VA 22150"
+    },
+    {
+      "type": "Men",
+      "islamic_date": "5 Shab'aan, 1448",
+      "georgian_date": "1/13/2027",
+      "time": "TBA",
+      "event": "Jashan e Wiladat Imam Zain Ul Abideen (AS)",
+      "maulana": "Ishrat Abbas Jaffri",
+      "sponsors": "Open",
+      "address": "7900 Backlick Rd, Springfield, VA 22150"
+    },
+    {
+      "type": "Men",
+      "islamic_date": "15 Shab'aan, 1448",
+      "georgian_date": "1/24/2027",
+      "time": "TBA",
+      "event": "Jashan e Wiladat Imam Mehdi (AS)",
+      "maulana": "TBA",
+      "sponsors": "Open",
       "address": "7900 Backlick Rd, Springfield, VA 22150"
     }
   ]
